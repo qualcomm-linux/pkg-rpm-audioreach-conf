@@ -2,7 +2,7 @@
 %global release_num 1
 
 Name:           audioreach-conf
-Version:        1.1.3
+Version:        1.3.0
 Release:        %{release_num}%{?dist}
 Summary:        AudioReach configuration files
 License:        BSD-3-Clause
@@ -137,6 +137,14 @@ install -m 0644 %{SOURCE2} %{buildroot}%{_sysconfdir}/acdbdata/QCM6490_IDP/works
 %{_sysconfdir}/card-defs.xml
 
 %changelog
+* Fri Dec 11 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.3.0-1
+- Update to 1.3.0
+- Add Maili, Talos Lyra and Glymur SVA configuration
+- Add DP Rx and HDMI Rx graphs for RB3 Gen 2 and QCS9075
+- Update the Nord and Shikra topology and add the NORD RRD ACDB install path
+- Add record support on RPi hats
+- Bypass the dynamic registration failure of built-in SVA modules
+
 * Tue Oct 27 2026 Febin Francis <ffrancis@qti.qualcomm.com> - 1.1.3-1
 - Update to 1.1.3
 - Add NORD_RIDE_SX and shikra CQS/IQS ACDB data
